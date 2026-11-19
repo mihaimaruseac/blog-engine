@@ -55,7 +55,7 @@ readOptions = defaultHakyllReaderOptions
 -- | Write options for 'blogCompiler'.
 writeOptions :: WriterOptions
 writeOptions = defaultHakyllWriterOptions
-  { writerHTMLMathMethod = MathJax ""
+  { writerMathMethod = MathJax ""
   , writerHighlightMethod = Skylighting highlightStyle
   }
 

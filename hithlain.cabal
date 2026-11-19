@@ -45,7 +45,7 @@ executable hithlain
     , linear ^>= 1.23.3
     , optparse-applicative ^>= 0.19.0.0
     , palette ^>= 0.3.0.4
-    , pandoc ^>= 3.10.1
+    , pandoc ^>= 3.14
     , pandoc-types ^>= 1.23.1.2
     , text ^>= 2.1.4
     , vector ^>= 0.13.2
