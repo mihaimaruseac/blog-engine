@@ -47,6 +47,6 @@ executable hithlain
     , palette ^>= 0.3.0.4
     , pandoc ^>= 3.14
     , pandoc-types ^>= 1.23.1.2
-    , text ^>= 2.1.4
+    , text ^>= 2.1.5
     , vector ^>= 0.13.2
     , yaml ^>= 0.11.11.2
