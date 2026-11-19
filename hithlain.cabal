@@ -43,7 +43,7 @@ executable hithlain
     , hashable ^>= 1.5.1
     , JuicyPixels ^>= 3.3.9
     , linear ^>= 1.23.3
-    , optparse-applicative ^>= 0.19
+    , optparse-applicative ^>= 0.19.0.0
     , palette ^>= 0.3.0.4
     , pandoc ^>= 3.10.1
     , pandoc-types ^>= 1.23.1.2
