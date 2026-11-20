@@ -41,7 +41,7 @@ executable hithlain
     , filepath ^>= 1.5.4.0
     , hakyll ^>= 4.17
     , hashable ^>= 1.5.1.0
-    , JuicyPixels ^>= 3.3.9
+    , JuicyPixels ^>= 3.3.10
     , linear ^>= 1.23.3
     , optparse-applicative ^>= 0.19.0.0
     , palette ^>= 0.3.0.4
