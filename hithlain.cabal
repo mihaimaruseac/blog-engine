@@ -40,7 +40,7 @@ executable hithlain
     , diagrams-rasterific ^>= 1.5.0.1
     , filepath ^>= 1.5.4.0
     , hakyll ^>= 4.17
-    , hashable ^>= 1.5.1
+    , hashable ^>= 1.5.1.0
     , JuicyPixels ^>= 3.3.9
     , linear ^>= 1.23.3
     , optparse-applicative ^>= 0.19.0.0
